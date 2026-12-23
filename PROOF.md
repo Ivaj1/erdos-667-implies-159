@@ -46,6 +46,8 @@ Both are open. (H) is equivalent to Problem 159, R(C₄,K_t) = O(t^{2−c}) (The
 
 ## Theorem A (unconditional)
 
+*Related:* Yi Yu (zenodo.org/records/24733040, 24766120, 24766131, December 2026; not used here) proves strict increases of c(p,q) inside short windows, many more in number for large p, without naming the individual step. Theorem A names individual steps.
+
 **Theorem A.** Let m ≥ 2, k ≥ 1, p = mk+1 ≥ 4 and r = p+m−3. Then γ(p,r) ≥ k/(k+1) = (p−1)/(p−1+m) > (p−2)/(p+m−2) ≥ γ(p,r+1).
 So **for every divisor m ≥ 2 of p−1 the step from r = p+m−3 to r+1 is strict.**
 
